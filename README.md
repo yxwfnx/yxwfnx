@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-      <details> <summary> <sub><a </sub>${\textsf{\color{#273083}  click me 4 more info }}$    ${\textsf{\color{#8091af}⸺[}}$ ⠀<a href="https://hits.sh/github.com/yxwfnx/"><img alt="Hits" src="https://hits.sh/github.com/yxwfnx.svg?style=flat-square&label=%E0%AC%B3&extraCount=1191&color=000000&labelColor=000000"/></a> ⠀ ${\textsf{\color{#8091af}]⸺}}$  </a> </summary> 
+      <details> <summary> <sub><a </sub>${\textsf{\color{#273083}  click me 4 more info }}$    ${\textsf{\color{#8091af}  ⸺[}}$ ⠀<a href="https://hits.sh/github.com/yxwfnx/"><img alt="Hits" src="https://hits.sh/github.com/yxwfnx.svg?style=flat-square&label=%E0%AC%B3&extraCount=1191&color=000000&labelColor=000000"/></a> ⠀ ${\textsf{\color{#8091af}]⸺}}$  </a> </summary> 
          <sub> <br>
             <br> 
             <img src="https://github.com/yxwfnx/yxwfnx1/blob/main/IMG-6365.gif?raw=true" /> <br>
